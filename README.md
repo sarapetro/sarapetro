@@ -1,61 +1,39 @@
 <div align="center">
-<a href="https://sarapetro.github.io/"><img src="assets/orbit-header.svg" width="100%" alt="Discover my world"></a><br><a href="https://github.com/sarapetro/esupport-oracle-apex"><img src="assets/orbit-esupport.svg" width="50%" alt="Explore eSupport"></a><a href="https://github.com/sarapetro/f1-driver-vs-car"><img src="assets/orbit-formula.svg" width="50%" alt="Explore Formula 1"></a><br><a href="https://github.com/sarapetro/tirana-41"><img src="assets/orbit-tirana.svg" width="36.5%" alt="Explore TIRANA/41"></a><a href="#about-me"><img src="assets/orbit-sara.svg" width="27%" alt="About Sara Petro"></a><a href="https://github.com/sarapetro/california-housing-ml"><img src="assets/orbit-california.svg" width="36.5%" alt="Explore California Housing"></a><br><a href="https://github.com/sarapetro/city-survival-java"><img src="assets/orbit-city.svg" width="45%" alt="Explore City Survival"></a><a href="https://github.com/sarapetro/netflix-data-analysis"><img src="assets/orbit-netflix.svg" width="55%" alt="Explore Netflix"></a><br><a href="https://sarapetro.github.io/"><img src="assets/orbit-footer.svg" width="100%" alt="Enter SaraVerse interactive portfolio"></a>
-</div>
 
-<div align="center">
+<img src="assets/saraverse-galaxy.svg" width="100%" alt="SaraVerse: six animated planets orbiting Sara Petro. Explore the numbered project links below.">
 
-[**Explore SaraVerse in 3D ↗**](https://sarapetro.github.io/) · [LinkedIn](https://www.linkedin.com/in/sara-petro-126203376/) · [Email](mailto:saraapetro@gmail.com) · [CV](https://github.com/sarapetro/my-cv)
+[Explore my worlds](#choose-a-world) · [About Me](#about-me) · [Education](#education) · [Contact](#contact)
 
 </div>
+
+## Choose a world
+
+| | |
+| :--- | :--- |
+| **[01 ✦ TIRANA/41](https://github.com/sarapetro/tirana-41)**<br><sub>Property intelligence · Machine Learning</sub> | **[02 ✦ Formula 1](https://github.com/sarapetro/f1-driver-vs-car)**<br><sub>Statistical research · Race pace</sub> |
+| **[03 ✦ California Housing](https://github.com/sarapetro/california-housing-ml)**<br><sub>Predictive modelling</sub> | **[04 ✦ Netflix](https://github.com/sarapetro/netflix-data-analysis)**<br><sub>Data analysis</sub> |
+| **[05 ✦ City Survival](https://github.com/sarapetro/city-survival-java)**<br><sub>Java · Game development</sub> | **[06 ✦ eSupport](https://github.com/sarapetro/esupport-oracle-apex)**<br><sub>Software systems · Oracle APEX</sub> |
 
 ## About Me
 
 **Sara Petro · Aspiring Machine Learning & AI Engineer**
 
-With a background in Computer Engineering and a growing focus on Machine Learning, Data Science and AI, I enjoy exploring complex problems, working with data and developing intelligent solutions.
+Computer Engineering student exploring Machine Learning, Data Science and AI. I enjoy working with data, solving complex problems and building intelligent solutions.
 
-Curious by nature and committed to continuous learning, I am eager to expand my technical expertise, take on new challenges and contribute to meaningful real-world applications.
-
-<details>
-<summary><b>Education</b></summary>
+## Education
 
 - **Polytechnic University of Tirana** — BSc in Computer Engineering · 2024–Present
 - **Holberton School** — Machine Learning · September 2026–Present
 
-</details>
+## Contact
 
-<details>
-<summary><b>Technical skills</b></summary>
-
-**AI & Machine Learning:** Machine Learning · Artificial Intelligence · Deep Learning · Scikit-learn · Unsupervised Learning · Machine Learning Models
-
-**Data Science & Analytics:** Data Analysis · Data Science · NumPy · Pandas · Matplotlib · Data Processing · Data Preparation · Data Visualization
-
-**Programming & Software:** Python · C · Algorithms · Data Structures · Object-Oriented Programming · Software Development
-
-**Web & APIs:** Web Development · HTML · CSS · JavaScript · Flask · REST APIs
-
-**Databases:** SQL · Oracle Database
-
-**Computer Engineering:** Computer Engineering · Computer Networking · Electronics
-
-</details>
-
-<details>
-<summary><b>Project index</b></summary>
-
-| World | Focus |
-|---|---|
-| [TIRANA/41](https://github.com/sarapetro/tirana-41) | Applied Machine Learning · Property intelligence |
-| [Formula 1](https://github.com/sarapetro/f1-driver-vs-car) | Statistical research · Race pace |
-| [California Housing](https://github.com/sarapetro/california-housing-ml) | Predictive modelling |
-| [Netflix](https://github.com/sarapetro/netflix-data-analysis) | Data analysis |
-| [City Survival](https://github.com/sarapetro/city-survival-java) | Java · Game development |
-| [eSupport](https://github.com/sarapetro/esupport-oracle-apex) | Software systems · Oracle APEX |
-
-</details>
+[LinkedIn ↗](https://www.linkedin.com/in/sara-petro-126203376/) · [Email ↗](mailto:saraapetro@gmail.com) · [CV ↗](https://github.com/sarapetro/my-cv)
 
 <div align="center">
+
+### ✦ There is more to explore
+
+[**Enter SaraVerse — my interactive website ↗**](https://sarapetro.github.io/)
 
 *One universe. Endless curiosity.*
 
