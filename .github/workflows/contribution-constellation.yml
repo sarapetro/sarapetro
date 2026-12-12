@@ -1,0 +1,47 @@
+name: Contribution Constellation
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/generate_constellation.py'
+      - 'tests/test_constellation.py'
+      - '.github/workflows/contribution-constellation.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-constellation
+  cancel-in-progress: false
+
+jobs:
+  constellation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Test the generator
+        run: python3 -m unittest discover -s tests -v
+      - name: Fetch real GitHub contributions and render SVG
+        env:
+          GH_TOKEN: ${{ secrets.GH_CONTRIBUTIONS_TOKEN || github.token }}
+        run: python3 scripts/generate_constellation.py --user sarapetro
+      - name: Commit only changed visualization
+        run: |
+          git add -- assets/contribution-constellation.svg
+          if git diff --cached --quiet; then
+            echo "Contribution constellation is unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution constellation"
+          git pull --rebase origin main
+          git push origin HEAD:main
