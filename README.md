@@ -8,6 +8,9 @@
 <a href="https://github.com/sarapetro/city-survival-java"><img src="assets/card-city-survival-java.svg" width="100%" alt="City Survival — Java · Game development"></a>
 <a href="https://github.com/sarapetro/esupport-oracle-apex"><img src="assets/card-esupport-oracle-apex.svg" width="100%" alt="eSupport — Software systems · Oracle APEX"></a>
 <img src="assets/profile-about.svg" width="100%" alt="About Sara: Computer Engineering background with a focus on Machine Learning, Data Science and AI. Education: Polytechnic University of Tirana — Computer Engineering; Holberton School — Machine Learning.">
+<!-- CONTRIBUTION-CONSTELLATION:START -->
+<img src="assets/contribution-constellation.svg" width="100%" alt="The Contribution Constellation: real GitHub contributions from the last 12 months. Each active day is a star; brightness and size reflect contribution count.">
+<!-- CONTRIBUTION-CONSTELLATION:END -->
 <a href="https://www.linkedin.com/in/sara-petro/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:saraapetro@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/sarapetro/my-cv">CV</a>
 <br><br>
 <i>One universe. Endless curiosity.</i>
