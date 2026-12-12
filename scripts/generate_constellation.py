@@ -129,13 +129,14 @@ text{{font-family:Arial,Helvetica,sans-serif}}
 @keyframes twinkle{{0%,100%{{opacity:.55}}50%{{opacity:1}}}}
 .meteor{{opacity:0;animation:shoot 23s linear infinite;animation-delay:var(--delay)}}
 @keyframes shoot{{0%,83%,100%{{opacity:0;transform:translate(0,0)}}84%{{opacity:.65;transform:translate(0,0)}}88%{{opacity:0;transform:translate(140px,65px)}}}}
+@media(max-width:600px){{.heading{{font-size:35px;letter-spacing:1px}}.subtitle{{font-size:28px}}.totals{{font-size:30px}}.range{{font-size:23px}}.motto{{font-size:27px}}}}
 @media(prefers-reduced-motion:reduce){{.twinkle{{animation:none}}.meteor{{display:none}}}}
 </style>
 <rect width="960" height="640" fill="#100819"/>
 <ellipse cx="480" cy="335" rx="440" ry="230" fill="url(#nebula)" transform="rotate(-12 480 335)"/>
 <ellipse cx="370" cy="335" rx="270" ry="165" fill="url(#rose)"/>
-<text x="480" y="61" text-anchor="middle" fill="#fbcfe8" font-size="27" letter-spacing="2.2">THE CONTRIBUTION CONSTELLATION</text>
-<text x="480" y="98" text-anchor="middle" fill="#c7b5d6" font-size="21" font-style="italic">Every contribution becomes a star.</text>
+<text class="heading" x="480" y="61" text-anchor="middle" fill="#fbcfe8" font-size="27" letter-spacing="2.2">THE CONTRIBUTION CONSTELLATION</text>
+<text class="subtitle" x="480" y="98" text-anchor="middle" fill="#c7b5d6" font-size="21" font-style="italic">Every contribution becomes a star.</text>
 ''']
     dust = random.Random(4917)
     s.append('<g aria-hidden="true" fill="#d1bbdf">')
@@ -171,9 +172,9 @@ text{{font-family:Arial,Helvetica,sans-serif}}
         s.append('<text x="480" y="335" text-anchor="middle" fill="#c7b5d6" font-size="22">A quiet sky. A new constellation awaits.</text>')
     for x, y, delay in ((180, 160, -4), (620, 200, -16)):
         s.append(f'<g class="meteor" aria-hidden="true" style="--delay:{delay}s"><path d="M{x} {y}l62 28" stroke="url(#meteor)" stroke-width="1.2"/><circle cx="{x+62}" cy="{y+28}" r="1.3" fill="#fff6ff"/></g>')
-    s.append(f'''<text x="480" y="555" text-anchor="middle" fill="#e4d0e9" font-size="23">{total:,} contributions<tspan fill="#785d8c">  ·  </tspan>{len(active):,} active days</text>
-<text x="480" y="584" text-anchor="middle" fill="#a992ba" font-size="16">{start.strftime('%d %b %Y')} — {end.strftime('%d %b %Y')} · GitHub contribution calendar</text>
-<text x="480" y="624" text-anchor="middle" fill="#c4b5fd" font-size="19" font-style="italic">One universe. Endless curiosity.</text>
+    s.append(f'''<text class="totals" x="480" y="555" text-anchor="middle" fill="#e4d0e9" font-size="23">{total:,} contributions<tspan fill="#785d8c">  ·  </tspan>{len(active):,} active days</text>
+<text class="range" x="480" y="584" text-anchor="middle" fill="#a992ba" font-size="16">{start.strftime('%d %b %Y')} — {end.strftime('%d %b %Y')} · GitHub contribution calendar</text>
+<text class="motto" x="480" y="624" text-anchor="middle" fill="#c4b5fd" font-size="19" font-style="italic">One universe. Endless curiosity.</text>
 </svg>
 ''')
     return ''.join(s)
