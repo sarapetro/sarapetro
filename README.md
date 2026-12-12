@@ -1,5 +1,5 @@
 <div align="center">
-<a href="https://sarapetro.github.io/"><img src="assets/saraverse-sun-glow.gif" width="100%" alt="Discover my world: six planets orbit SARA PETRO in an animated galaxy."></a>
+<a href="https://sarapetro.github.io/"><img src="assets/saraverse-pink-final.gif" width="100%" alt="Discover my world: six planets orbit SARA PETRO in an animated galaxy."></a>
 <a href="https://sarapetro.github.io/"><img src="assets/enter-universe.svg" width="100%" alt="Enter the interactive universe. Select your destination below."></a>
 <a href="https://github.com/sarapetro/tirana-41"><img src="assets/card-tirana-41.svg" width="100%" alt="TIRANA/41 — Property intelligence · Machine Learning"></a>
 <a href="https://github.com/sarapetro/f1-driver-vs-car"><img src="assets/card-f1-driver-vs-car.svg" width="100%" alt="Formula 1 — Statistical research · Race pace"></a>
