@@ -11,7 +11,7 @@
 <!-- CONTRIBUTION-CONSTELLATION:START -->
 <img src="assets/contribution-constellation.svg" width="100%" alt="The Contribution Constellation: real GitHub contributions from the last 12 months. Each active day is a star; brightness and size reflect contribution count.">
 <!-- CONTRIBUTION-CONSTELLATION:END -->
-<a href="https://www.linkedin.com/in/sara-petro/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:saraapetro@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/sarapetro/my-cv">CV</a>
+<a href="https://www.linkedin.com/in/sara-petro/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:saraapetro@gmail.com">Email</a> &nbsp; · &nbsp; <a href="https://github.com/sarapetro/sarapetro/blob/main/assets/CV_Sara_Petro.pdf">CV</a>
 <br><br>
 <i>One universe. Endless curiosity.</i>
 </div>
